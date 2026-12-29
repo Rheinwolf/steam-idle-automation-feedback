@@ -1,0 +1,27 @@
+name: 🌍 Fix a translation
+description: A wrong, odd or missing text in your language.
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: The translations are written by an AI, so your corrections help a lot.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Polski
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What does it say now, and where?
+      description: Copy the text or add a screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What should it say?
+    validations:
+      required: true

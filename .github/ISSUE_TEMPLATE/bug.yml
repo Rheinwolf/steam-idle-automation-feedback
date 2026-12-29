@@ -1,0 +1,48 @@
+name: 🐞 Report a bug
+description: Something does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for telling me! You can write in your own language.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where?
+      options:
+        - PC program (Windows)
+        - PC program (macOS)
+        - PC program (Linux)
+        - Android app
+        - iPhone app
+        - Browser extension
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You find it in the title bar or in the settings.
+      placeholder: v3.2.5
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshots
+      description: "Optional: drag in steam_idle.log from Documents/Steam Idle Automation, or a screenshot."
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed API keys, cookies and passwords from text, logs and screenshots. Everything here is public.
+          required: true

@@ -1,0 +1,19 @@
+name: 💡 Suggest an idea
+description: Something new, or something that could be better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Nice, I like ideas! You can write in your own language.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you wish for?
+      description: Describe it the way you would use it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with?
+      description: Optional.
