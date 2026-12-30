@@ -1,0 +1,20 @@
+# Steam Idle Automation کے لیے آرا
+
+> 🌍 [English](../../../README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Italiano](../it/README.md) · [Português (BR)](../pt-BR/README.md) · [Nederlands](../nl/README.md) · [Polski](../pl/README.md) · [Русский](../ru/README.md) · [Українська](../uk/README.md) · [Türkçe](../tr/README.md) · [日本語](../ja/README.md) · [简体中文](../zh-CN/README.md) · [繁體中文](../zh-TW/README.md) · [한국어](../ko/README.md) · [العربية](../ar/README.md) · [हिन्दी](../hi/README.md) · [Bahasa Indonesia](../id/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [বাংলা](../bn/README.md) · **اردو**
+
+یہ [Steam Idle Automation](https://github.com/Rheinwolf/steam-idle-automation/blob/main/docs/i18n/ur/README.md) کے بارے میں خرابیوں، خیالات اور سوالات کی جگہ ہے۔ خود پروگرام، ڈاؤن لوڈز اور کوڈ وہاں ہیں۔
+
+### 🐞 [خرابی بتائیں](https://github.com/Rheinwolf/steam-idle-automation-feedback/issues/new?template=bug.yml)
+
+### 💡 [خیال پیش کریں](https://github.com/Rheinwolf/steam-idle-automation-feedback/issues/new?template=idea.yml)
+
+### 🌍 [ترجمہ درست کریں](https://github.com/Rheinwolf/steam-idle-automation-feedback/issues/new?template=translation.yml)
+
+### 💬 [گفتگو شروع کریں](https://github.com/Rheinwolf/steam-idle-automation-feedback/discussions/new?category=general)
+
+### 🎮 [Discord](https://discord.gg/tMVYPW7TgJ)
+
+- اپنی زبان میں لکھیں، کوئی مسئلہ نہیں۔
+- لاگ یا اسکرین شاٹ شیئر کرنے سے پہلے API کلیدیں، کوکیز اور پاس ورڈ ہٹا دیں۔ یہاں سب کچھ عوامی ہے۔
+- سیکیورٹی کا مسئلہ؟ براہِ کرم نجی طور پر بتائیں: [SECURITY.md](https://github.com/Rheinwolf/steam-idle-automation/blob/main/docs/i18n/ur/SECURITY.md)۔
+- دوسری ریپوزٹری کیوں؟ مرکزی ریپوزٹری میں ہر نمبر ایک ورژن ہے۔ یہاں آپ جتنا چاہیں کھول سکتے ہیں۔
